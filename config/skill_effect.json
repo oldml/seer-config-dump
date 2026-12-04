@@ -36164,6 +36164,66 @@
       "tagAboss": 1,
       "tagBboss": 1,
       "tagCboss": 1
+    },
+    {
+      "formattingAdjustment": "",
+      "ifTextItalic": "对手不处于能力下降状态时",
+      "info": "对手不处于能力下降状态时此技能先制+1",
+      "tagA": "先制",
+      "tagB": "",
+      "tagC": "",
+      "argsNum": 0,
+      "Bosseffective": 1,
+      "id": 2631,
+      "isif": 1,
+      "tagAboss": 1,
+      "tagBboss": 1,
+      "tagCboss": 1
+    },
+    {
+      "formattingAdjustment": "未击败对手时，若对手当回合未使用技能则吸取对手所有技能{0}点PP\r\n-->每溢出{1}点对手{2}回合内先制-{3}",
+      "ifTextItalic": "未击败对手时",
+      "info": "未击败对手时，若对手当回合未使用技能则吸取对手所有技能{0}点PP，每溢出{1}点对手{2}回合内先制-{3}",
+      "tagA": "吸PP",
+      "tagB": "先制",
+      "tagC": "",
+      "argsNum": 4,
+      "Bosseffective": 1,
+      "id": 2632,
+      "isif": 1,
+      "tagAboss": 1,
+      "tagBboss": 1,
+      "tagCboss": 1
+    },
+    {
+      "formattingAdjustment": "",
+      "ifTextItalic": "此技能位于1/2/3/4号位时",
+      "info": "此技能位于1/2/3/4号位时，自身获得冠绝火龙神力/冠绝飞龙神力/冠绝岩龙神力/冠绝冰龙神力",
+      "tagA": "",
+      "tagB": "",
+      "tagC": "",
+      "argsNum": 0,
+      "Bosseffective": 1,
+      "id": 2633,
+      "isif": 1,
+      "tagAboss": 1,
+      "tagBboss": 1,
+      "tagCboss": 1
+    },
+    {
+      "formattingAdjustment": "",
+      "ifTextItalic": "对手为自身天敌或自身为对手天敌时",
+      "info": "对手为自身天敌或自身为对手天敌时，自身下{0}次受到高于{1}的攻击伤害后保留{2}点体力",
+      "tagA": "免死",
+      "tagB": "",
+      "tagC": "",
+      "argsNum": 3,
+      "Bosseffective": 1,
+      "id": 2634,
+      "isif": 1,
+      "tagAboss": 1,
+      "tagBboss": 1,
+      "tagCboss": 1
     }
   ]
 }

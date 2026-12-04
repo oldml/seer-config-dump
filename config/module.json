@@ -7098,6 +7098,34 @@
       "currAppDo": 1,
       "id": 1341,
       "isFullScreen": 1
+    },
+    {
+      "moduleName": "fairylandGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1342,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "soulEmperorNewSkinPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1343,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "gethhjsmain",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1344,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "elfTrialGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1345,
+      "isFullScreen": 1
     }
   ]
 }

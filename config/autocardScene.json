@@ -29,6 +29,16 @@
       "id": 3,
       "rarity": 2,
       "stat": -1214218277
+    },
+    {
+      "bookresouce": "map4",
+      "des": "活动获取",
+      "name": "英雄圣殿",
+      "resource": "Herohall",
+      "tag": "2_活动限定",
+      "id": 4,
+      "rarity": 2,
+      "stat": -1214218276
     }
   ]
 }

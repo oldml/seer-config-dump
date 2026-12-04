@@ -13538,7 +13538,7 @@
         "petId": 13311
       },
       {
-        "moveName1": "阿卡伊",
+        "moveName1": "拉卡伊",
         "moveName2": "守候",
         "moveId": 38629,
         "petId": 4964
@@ -13568,8 +13568,8 @@
         "petId": 4967
       },
       {
-        "moveName1": "阿卡",
-        "moveName2": "伊狂欢",
+        "moveName1": "拉卡伊",
+        "moveName2": "狂欢",
         "moveId": 38655,
         "petId": 4968
       },
@@ -13596,6 +13596,12 @@
         "moveName2": "摹心",
         "moveId": 38667,
         "petId": 4972
+      },
+      {
+        "moveName1": "拉卡伊",
+        "moveName2": "见证",
+        "moveId": 38670,
+        "petId": 4973
       },
       {
         "moveName1": "神灵",

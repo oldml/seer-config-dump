@@ -771,11 +771,11 @@
     {
       "actionName": "autocardS2",
       "controller": "AutoOpenLocalOnce",
-      "endTime": "",
+      "endTime": "2026_12_04 10:00:00",
       "param1": "autocardS2",
       "param2": "",
       "param3": "",
-      "startTime": "",
+      "startTime": "2026_09_11 10:00:00",
       "id": 66,
       "moduleId": 910,
       "state": 1

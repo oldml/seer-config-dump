@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "Name": "师澜因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400618,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
       "Name": "托罗阿因子",
       "catID": 24,
       "Hide": 0,

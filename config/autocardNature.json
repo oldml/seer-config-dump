@@ -41,6 +41,11 @@
       "id": 9
     },
     {
+      "name": "超能",
+      "picID": "psychic",
+      "id": 10
+    },
+    {
       "name": "龙",
       "picID": "dragon",
       "id": 15

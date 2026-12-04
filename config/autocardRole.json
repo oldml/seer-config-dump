@@ -903,7 +903,7 @@
     {
       "BuffId": "30060",
       "BuffParam": "3_1",
-      "desc": "他走在潮流的最前沿，任何新出现的事务街头玩家都愿意去倾力尝试，毕竟机生苦短，肯定要找到自己最感兴趣的体验啦。",
+      "desc": "他走在潮流的最前沿，任何新出现的事物，街头玩家都愿意去倾力尝试，毕竟机生苦短，肯定要找到自己最感兴趣的体验啦。",
       "name": "街头玩家",
       "skillName": "知名节奏",
       "skillTxt": "商店阶段中每3次主动刷新商店后，获得当回合可用的1次免费刷新（距离触发：{0}）",
@@ -939,6 +939,26 @@
       "skillID": 47,
       "skillRoundLimit": 0,
       "skillType": 0
+    },
+    {
+      "BuffId": "30063",
+      "BuffParam": "1",
+      "desc": "久经战场和同伴们考验的超能士官，沉着冷静，严于律己。他最擅长运用“精神之力”操控战局，是个不可轻视的对手。",
+      "name": "超能士官",
+      "skillName": "超能感应",
+      "skillTxt": "随机获得1张具现法术，每回合限1次",
+      "skillUpgrade": "",
+      "CountNum": 0,
+      "Display": 1,
+      "health": 50,
+      "id": 48,
+      "nature": 10,
+      "picID": 48,
+      "skillCostNum": 1,
+      "skillGameLimit": 0,
+      "skillID": 48,
+      "skillRoundLimit": 1,
+      "skillType": 1
     },
     {
       "BuffId": "30020",

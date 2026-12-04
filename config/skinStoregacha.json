@@ -1,44 +1,14 @@
 {
   "data": [
     {
-      "Des": "直售300",
-      "Name": "睥睨万物·嬴政",
-      "DiamondPrice": 300,
+      "Des": "直售498",
+      "Name": "戾夜萃魂·百罗鬼帝",
+      "DiamondPrice": 498,
       "id": 1,
-      "item_id": 1728420,
-      "MonID": 4468,
-      "ProductId": 262716,
-      "SkinID": 518
-    },
-    {
-      "Des": "直售150",
-      "Name": "宝象灵尊",
-      "DiamondPrice": 150,
-      "id": 2,
-      "item_id": 1728421,
-      "MonID": 4002,
-      "ProductId": 262717,
-      "SkinID": 444
-    },
-    {
-      "Des": "直售398",
-      "Name": "兽灵镇煞·御象灵尊",
-      "DiamondPrice": 398,
-      "id": 3,
-      "item_id": 1728429,
-      "MonID": 4002,
-      "ProductId": 262720,
-      "SkinID": 357
-    },
-    {
-      "Des": "直售198",
-      "Name": "灾厄萌妃",
-      "DiamondPrice": 198,
-      "id": 4,
-      "item_id": 1728422,
-      "MonID": 3396,
-      "ProductId": 262718,
-      "SkinID": 334
+      "item_id": 1728684,
+      "MonID": 4444,
+      "ProductId": 262915,
+      "SkinID": 827
     }
   ]
 }

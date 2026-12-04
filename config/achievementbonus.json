@@ -10079,6 +10079,30 @@
       "id": 1258,
       "rewardtype": 1,
       "Rule": 10
+    },
+    {
+      "rewardcnt": "100",
+      "rewardid": "1728635",
+      "Branch": 175,
+      "id": 1259,
+      "rewardtype": 1,
+      "Rule": 8
+    },
+    {
+      "rewardcnt": "200",
+      "rewardid": "1728635",
+      "Branch": 175,
+      "id": 1260,
+      "rewardtype": 1,
+      "Rule": 9
+    },
+    {
+      "rewardcnt": "300",
+      "rewardid": "1728635",
+      "Branch": 175,
+      "id": 1261,
+      "rewardtype": 1,
+      "Rule": 10
     }
   ]
 }
