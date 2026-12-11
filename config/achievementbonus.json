@@ -10103,6 +10103,14 @@
       "id": 1261,
       "rewardtype": 1,
       "Rule": 10
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1",
+      "Branch": 172,
+      "id": 1262,
+      "rewardtype": 1,
+      "Rule": 20
     }
   ]
 }

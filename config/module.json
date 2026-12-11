@@ -5630,6 +5630,13 @@
       "isFullScreen": 0
     },
     {
+      "moduleName": "mhwtLegendSkin",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 925,
+      "isFullScreen": 0
+    },
+    {
       "moduleName": "zuma",
       "resConfig": null,
       "currAppDo": 1,
@@ -7125,6 +7132,34 @@
       "resConfig": null,
       "currAppDo": 1,
       "id": 1345,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "petDictionaryActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1346,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "yearvip2026‌PartingGift",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1347,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "stiaMegaPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1348,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "soulGuideToSeaEntryPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1349,
       "isFullScreen": 1
     }
   ]

@@ -4859,6 +4859,20 @@
       "IsSelect": 0
     },
     {
+      "buffDes": "卡牌\t从手牌放置到场上时，获得a张法术牌b",
+      "buffobject": "卡牌",
+      "buffparam": "a_b",
+      "effectIcon": "",
+      "id": 10355,
+      "IsBfBattleEffect": 0,
+      "IsColdWaveEffect": 0,
+      "IsDeathEffect": 0,
+      "IsGrowthEffect": 0,
+      "IsManifestEffect": 0,
+      "IsPlaceEffect": 0,
+      "IsSelect": 0
+    },
+    {
       "buffDes": "获得a枚金币",
       "buffobject": "魔法",
       "buffparam": "a",

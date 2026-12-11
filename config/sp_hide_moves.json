@@ -1100,6 +1100,50 @@
         "moves": 38635,
         "movetype": 1,
         "newse": 0
+      },
+      {
+        "itemname": "完成精灵觉醒",
+        "movesname": "斥空奔雷",
+        "id": 10102,
+        "item": 0,
+        "itemnumber": 0,
+        "monster": 3994,
+        "moves": 38676,
+        "movetype": 2,
+        "newse": 0
+      },
+      {
+        "itemname": "完成精灵觉醒",
+        "movesname": "彻霄之钟",
+        "id": 10103,
+        "item": 0,
+        "itemnumber": 0,
+        "monster": 3994,
+        "moves": 29539,
+        "movetype": 2,
+        "newse": 0
+      },
+      {
+        "itemname": "完成精灵觉醒",
+        "movesname": "王·尘缨涣灭",
+        "id": 10104,
+        "item": 0,
+        "itemnumber": 0,
+        "monster": 3994,
+        "moves": 38677,
+        "movetype": 2,
+        "newse": 0
+      },
+      {
+        "itemname": "完成精灵觉醒",
+        "movesname": "王·天殛九陨",
+        "id": 10105,
+        "item": 0,
+        "itemnumber": 0,
+        "monster": 3994,
+        "moves": 38678,
+        "movetype": 2,
+        "newse": 0
       }
     ],
     "SpMoves": [

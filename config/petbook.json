@@ -1414,8 +1414,8 @@
             "Go": "app/FinalActivityPanel",
             "Redirect": "module",
             "Mintmark": null,
-            "ID": 4973,
-            "ImageID": 4973,
+            "ID": 4974,
+            "ImageID": 4974,
             "Label": 0,
             "monID": 0,
             "type": 0
@@ -1425,10 +1425,10 @@
             "Go": "app/FinalActivityPanel",
             "Redirect": "module",
             "Mintmark": null,
-            "ID": 895,
-            "ImageID": 1400895,
+            "ID": 897,
+            "ImageID": 1400897,
             "Label": 0,
-            "monID": 4870,
+            "monID": 3994,
             "type": 1
           },
           {
@@ -1436,10 +1436,10 @@
             "Go": "app/FinalActivityPanel",
             "Redirect": "module",
             "Mintmark": null,
-            "ID": 896,
-            "ImageID": 1400896,
+            "ID": 898,
+            "ImageID": 1400898,
             "Label": 0,
-            "monID": 3847,
+            "monID": 4853,
             "type": 1
           }
         ]
@@ -23079,7 +23079,7 @@
       {
         "DefName": "风暴女神·斯蒂亚",
         "Features": "X战队之斯蒂亚完全体形态，面对猖獗的海盗毅然出击，最喜欢吃的食物是鲜蔬沙拉...",
-        "Target": "",
+        "Target": "150162",
         "ID": 3632
       },
       {
@@ -25431,7 +25431,7 @@
       {
         "DefName": "瀚海界神",
         "Features": "瀚海界皇的完全体，完全掌控了大海的奥义，碧色清波听候他的差遣、河海波涛履行着他的意志！",
-        "Target": "",
+        "Target": "150161",
         "ID": 4030
       },
       {
@@ -31081,6 +31081,12 @@
         "ID": 4973
       },
       {
+        "DefName": "髓影·多尔西斯",
+        "Features": "多尔西斯被拉卡伊人称为“最强的械灵战士”，它击坠过无数全副武装的瓦卡，也率领械灵侵入过法卡洛亚城。",
+        "Target": "153201/1048",
+        "ID": 4974
+      },
+      {
         "DefName": "镇世神岳·玄武",
         "Features": "玄武，帕诺的远古神兽、大地的守护者——他曾以伟岸之躯抵御世间最凶猛的灾厄，碎为戈拉后以钢铁新壳归来，仍在守护帕诺之夜。",
         "Target": "150145",
@@ -31089,7 +31095,7 @@
       {
         "DefName": "圣光灵神SP",
         "Features": "圣光灵神领悟到了圣光的真谛，将体内的力量转化为了更为强大的圣光，他对正义与守护的信念，从此变得更加坚定。",
-        "Target": "114182",
+        "Target": "295001",
         "ID": 13311
       }
     ],

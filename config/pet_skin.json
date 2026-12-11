@@ -14883,7 +14883,7 @@
           }
         ],
         "ID": 828,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 3586,
         "Type": 3
       },
@@ -14901,7 +14901,7 @@
           }
         ],
         "ID": 829,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4358,
         "Type": 3
       },
@@ -14919,7 +14919,7 @@
           }
         ],
         "ID": 830,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 3886,
         "Type": 3
       },
@@ -14937,7 +14937,7 @@
           }
         ],
         "ID": 831,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4629,
         "Type": 3
       },
@@ -15099,7 +15099,7 @@
           }
         ],
         "ID": 840,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4911,
         "Type": 3
       },
@@ -15153,7 +15153,7 @@
           }
         ],
         "ID": 843,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 3940,
         "Type": 3
       },
@@ -15243,7 +15243,7 @@
           }
         ],
         "ID": 848,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4915,
         "Type": 3
       },
@@ -15261,7 +15261,7 @@
           }
         ],
         "ID": 849,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4908,
         "Type": 3
       },
@@ -16109,6 +16109,42 @@
         "ID": 896,
         "Jumptarget": 114193,
         "MonID": 3847,
+        "Type": 3
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "Name": "玄曜·格劳瑞",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "ID": 897,
+        "Jumptarget": 114017,
+        "MonID": 3994,
+        "Type": 2
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "Name": "纯白朝阳·梅赫维特",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "ID": 898,
+        "Jumptarget": 114194,
+        "MonID": 4853,
         "Type": 3
       }
     ]

@@ -5268,6 +5268,17 @@
       "portrait": "tuoluoa_fg",
       "id": 479,
       "scale": 1
+    },
+    {
+      "CharacterID": "shenliu2_close",
+      "emoji": "shenliu_01,shenliu_02,shenliu_03,shenliu_04,shenliu_05,shenliu_06,shenliu_07",
+      "emojixy": "",
+      "head": "",
+      "initialposition": "55,-150",
+      "name": "神流",
+      "portrait": "shenliu2_fg",
+      "id": 480,
+      "scale": 3
     }
   ]
 }
