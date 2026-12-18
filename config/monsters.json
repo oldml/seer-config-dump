@@ -645100,6 +645100,502 @@
         "Vip": 0
       },
       {
+        "DefName": "腐髑·卡德维尔",
+        "ExtraMoves": {
+          "AdvMove": null,
+          "Move": [
+            {
+              "ID": 38682,
+              "LearningLv": 76,
+              "Rec": 0,
+              "Tag": 0
+            }
+          ],
+          "SpMove": null
+        },
+        "LearnableMoves": {
+          "AdvMove": null,
+          "Move": [
+            {
+              "ID": 10086,
+              "LearningLv": 1,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 20889,
+              "LearningLv": 5,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 13601,
+              "LearningLv": 9,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 20241,
+              "LearningLv": 13,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 10330,
+              "LearningLv": 17,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 38680,
+              "LearningLv": 21,
+              "Rec": 1,
+              "Tag": 1
+            },
+            {
+              "ID": 20355,
+              "LearningLv": 25,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 13693,
+              "LearningLv": 29,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 24622,
+              "LearningLv": 33,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 10183,
+              "LearningLv": 37,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 24623,
+              "LearningLv": 41,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 33501,
+              "LearningLv": 45,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29540,
+              "LearningLv": 49,
+              "Rec": 1,
+              "Tag": 2
+            },
+            {
+              "ID": 33502,
+              "LearningLv": 53,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29541,
+              "LearningLv": 57,
+              "Rec": 1,
+              "Tag": 3
+            },
+            {
+              "ID": 38681,
+              "LearningLv": 61,
+              "Rec": 1,
+              "Tag": 4
+            }
+          ],
+          "SpMove": null
+        },
+        "Move": null,
+        "ShowExtraMoves": null,
+        "SpExtraMoves": null,
+        "Atk": 154,
+        "CharacterAttrParam": 0,
+        "Combo": 0,
+        "Def": 108,
+        "EvolvesTo": 0,
+        "EvolvFlag": 0,
+        "EvolvingLv": 0,
+        "FreeForbidden": 1,
+        "Gender": 0,
+        "HP": 162,
+        "ID": 4975,
+        "isFlyPet": 0,
+        "isRidePet": 0,
+        "PetClass": 3636,
+        "RealId": 0,
+        "SpAtk": 70,
+        "Spd": 133,
+        "SpDef": 108,
+        "Support": 0,
+        "Transform": 0,
+        "Type": 103,
+        "Vip": 0
+      },
+      {
+        "DefName": "神代·魔焰猩猩",
+        "ExtraMoves": {
+          "AdvMove": null,
+          "Move": [
+            {
+              "ID": 38684,
+              "LearningLv": 76,
+              "Rec": 0,
+              "Tag": 0
+            }
+          ],
+          "SpMove": null
+        },
+        "LearnableMoves": {
+          "AdvMove": null,
+          "Move": [
+            {
+              "ID": 10086,
+              "LearningLv": 1,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 20001,
+              "LearningLv": 5,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 10817,
+              "LearningLv": 9,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 38573,
+              "LearningLv": 13,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29470,
+              "LearningLv": 17,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 38574,
+              "LearningLv": 21,
+              "Rec": 1,
+              "Tag": 1
+            },
+            {
+              "ID": 10412,
+              "LearningLv": 25,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29471,
+              "LearningLv": 29,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 10030,
+              "LearningLv": 33,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29542,
+              "LearningLv": 37,
+              "Rec": 1,
+              "Tag": 2
+            },
+            {
+              "ID": 29543,
+              "LearningLv": 41,
+              "Rec": 1,
+              "Tag": 3
+            },
+            {
+              "ID": 38683,
+              "LearningLv": 45,
+              "Rec": 1,
+              "Tag": 4
+            }
+          ],
+          "SpMove": null
+        },
+        "Move": null,
+        "ShowExtraMoves": null,
+        "SpExtraMoves": null,
+        "Atk": 146,
+        "CharacterAttrParam": 0,
+        "Combo": 0,
+        "Def": 115,
+        "EvolvesTo": 0,
+        "EvolvFlag": 0,
+        "EvolvingLv": 0,
+        "FreeForbidden": 1,
+        "Gender": 1,
+        "HP": 164,
+        "ID": 4976,
+        "isFlyPet": 0,
+        "isRidePet": 0,
+        "PetClass": 3637,
+        "RealId": 0,
+        "SpAtk": 70,
+        "Spd": 140,
+        "SpDef": 115,
+        "Support": 0,
+        "Transform": 0,
+        "Type": 77,
+        "Vip": 0
+      },
+      {
+        "DefName": "神代·鲁斯王",
+        "ExtraMoves": {
+          "AdvMove": null,
+          "Move": [
+            {
+              "ID": 38686,
+              "LearningLv": 76,
+              "Rec": 0,
+              "Tag": 0
+            }
+          ],
+          "SpMove": null
+        },
+        "LearnableMoves": {
+          "AdvMove": null,
+          "Move": [
+            {
+              "ID": 11008,
+              "LearningLv": 1,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 20003,
+              "LearningLv": 5,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 38576,
+              "LearningLv": 9,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 10024,
+              "LearningLv": 13,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29472,
+              "LearningLv": 17,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 38577,
+              "LearningLv": 21,
+              "Rec": 1,
+              "Tag": 1
+            },
+            {
+              "ID": 11010,
+              "LearningLv": 25,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29473,
+              "LearningLv": 29,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 11011,
+              "LearningLv": 33,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29544,
+              "LearningLv": 37,
+              "Rec": 1,
+              "Tag": 2
+            },
+            {
+              "ID": 29545,
+              "LearningLv": 41,
+              "Rec": 1,
+              "Tag": 3
+            },
+            {
+              "ID": 38685,
+              "LearningLv": 45,
+              "Rec": 1,
+              "Tag": 4
+            }
+          ],
+          "SpMove": null
+        },
+        "Move": null,
+        "ShowExtraMoves": null,
+        "SpExtraMoves": null,
+        "Atk": 151,
+        "CharacterAttrParam": 0,
+        "Combo": 0,
+        "Def": 110,
+        "EvolvesTo": 0,
+        "EvolvFlag": 0,
+        "EvolvingLv": 0,
+        "FreeForbidden": 1,
+        "Gender": 1,
+        "HP": 174,
+        "ID": 4977,
+        "isFlyPet": 0,
+        "isRidePet": 0,
+        "PetClass": 3638,
+        "RealId": 0,
+        "SpAtk": 70,
+        "Spd": 135,
+        "SpDef": 110,
+        "Support": 0,
+        "Transform": 0,
+        "Type": 133,
+        "Vip": 0
+      },
+      {
+        "DefName": "神代·丽莎布布",
+        "ExtraMoves": {
+          "AdvMove": null,
+          "Move": [
+            {
+              "ID": 38688,
+              "LearningLv": 76,
+              "Rec": 0,
+              "Tag": 0
+            }
+          ],
+          "SpMove": null
+        },
+        "LearnableMoves": {
+          "AdvMove": null,
+          "Move": [
+            {
+              "ID": 10001,
+              "LearningLv": 1,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 20001,
+              "LearningLv": 5,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 10002,
+              "LearningLv": 9,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 38579,
+              "LearningLv": 13,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 20008,
+              "LearningLv": 17,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 38580,
+              "LearningLv": 21,
+              "Rec": 1,
+              "Tag": 1
+            },
+            {
+              "ID": 10012,
+              "LearningLv": 25,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29474,
+              "LearningLv": 29,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29475,
+              "LearningLv": 33,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "ID": 29546,
+              "LearningLv": 37,
+              "Rec": 1,
+              "Tag": 2
+            },
+            {
+              "ID": 29547,
+              "LearningLv": 41,
+              "Rec": 1,
+              "Tag": 3
+            },
+            {
+              "ID": 38687,
+              "LearningLv": 45,
+              "Rec": 1,
+              "Tag": 4
+            }
+          ],
+          "SpMove": null
+        },
+        "Move": null,
+        "ShowExtraMoves": null,
+        "SpExtraMoves": null,
+        "Atk": 70,
+        "CharacterAttrParam": 4,
+        "Combo": 0,
+        "Def": 120,
+        "EvolvesTo": 0,
+        "EvolvFlag": 0,
+        "EvolvingLv": 0,
+        "FreeForbidden": 1,
+        "Gender": 2,
+        "HP": 180,
+        "ID": 4978,
+        "isFlyPet": 0,
+        "isRidePet": 0,
+        "PetClass": 3639,
+        "RealId": 0,
+        "SpAtk": 130,
+        "Spd": 130,
+        "SpDef": 120,
+        "Support": 0,
+        "Transform": 0,
+        "Type": 82,
+        "Vip": 0
+      },
+      {
         "DefName": "镇世神岳·玄武",
         "ExtraMoves": {
           "AdvMove": null,
@@ -645221,26 +645717,26 @@
             {
               "ID": 38548,
               "LearningLv": 72,
-              "Rec": 0,
-              "Tag": 0
+              "Rec": 1,
+              "Tag": 1
             },
             {
               "ID": 29463,
               "LearningLv": 73,
-              "Rec": 0,
-              "Tag": 0
+              "Rec": 1,
+              "Tag": 2
             },
             {
               "ID": 29464,
               "LearningLv": 74,
-              "Rec": 0,
-              "Tag": 0
+              "Rec": 1,
+              "Tag": 3
             },
             {
               "ID": 38549,
               "LearningLv": 75,
-              "Rec": 0,
-              "Tag": 0
+              "Rec": 1,
+              "Tag": 4
             }
           ],
           "SpMove": null
@@ -645595,26 +646091,26 @@
             {
               "ID": 38624,
               "LearningLv": 66,
-              "Rec": 0,
-              "Tag": 0
+              "Rec": 1,
+              "Tag": 1
             },
             {
               "ID": 29502,
               "LearningLv": 67,
-              "Rec": 0,
-              "Tag": 0
+              "Rec": 1,
+              "Tag": 2
             },
             {
               "ID": 29503,
               "LearningLv": 68,
-              "Rec": 0,
-              "Tag": 0
+              "Rec": 1,
+              "Tag": 3
             },
             {
               "ID": 38625,
               "LearningLv": 69,
-              "Rec": 0,
-              "Tag": 0
+              "Rec": 1,
+              "Tag": 4
             }
           ],
           "SpMove": null
@@ -749045,6 +749541,36 @@
         "isRidePet": 0,
         "PetClass": 0,
         "RealId": 0,
+        "SpAtk": 0,
+        "Spd": 0,
+        "SpDef": 0,
+        "Support": 0,
+        "Transform": 0,
+        "Type": 0,
+        "Vip": 0
+      },
+      {
+        "DefName": "圣光灵皇",
+        "ExtraMoves": null,
+        "LearnableMoves": null,
+        "Move": null,
+        "ShowExtraMoves": null,
+        "SpExtraMoves": null,
+        "Atk": 0,
+        "CharacterAttrParam": 0,
+        "Combo": 0,
+        "Def": 0,
+        "EvolvesTo": 0,
+        "EvolvFlag": 0,
+        "EvolvingLv": 0,
+        "FreeForbidden": 0,
+        "Gender": 0,
+        "HP": 0,
+        "ID": 1400899,
+        "isFlyPet": 0,
+        "isRidePet": 0,
+        "PetClass": 0,
+        "RealId": 2873,
         "SpAtk": 0,
         "Spd": 0,
         "SpDef": 0,

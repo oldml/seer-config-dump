@@ -1,0 +1,400 @@
+{
+  "data": [
+    {
+      "name": "生命+4",
+      "Attribute": 1,
+      "id": 1,
+      "Num": 4,
+      "Quality": 1,
+      "Shape": 1,
+      "to": 2
+    },
+    {
+      "name": "生命+8",
+      "Attribute": 1,
+      "id": 2,
+      "Num": 8,
+      "Quality": 2,
+      "Shape": 1,
+      "to": 3
+    },
+    {
+      "name": "生命+16",
+      "Attribute": 1,
+      "id": 3,
+      "Num": 16,
+      "Quality": 3,
+      "Shape": 1,
+      "to": 4
+    },
+    {
+      "name": "生命+32",
+      "Attribute": 1,
+      "id": 4,
+      "Num": 32,
+      "Quality": 4,
+      "Shape": 1,
+      "to": 0
+    },
+    {
+      "name": "力量+1",
+      "Attribute": 2,
+      "id": 5,
+      "Num": 1,
+      "Quality": 1,
+      "Shape": 1,
+      "to": 6
+    },
+    {
+      "name": "力量+2",
+      "Attribute": 2,
+      "id": 6,
+      "Num": 2,
+      "Quality": 2,
+      "Shape": 1,
+      "to": 7
+    },
+    {
+      "name": "力量+4",
+      "Attribute": 2,
+      "id": 7,
+      "Num": 4,
+      "Quality": 3,
+      "Shape": 1,
+      "to": 8
+    },
+    {
+      "name": "力量+8",
+      "Attribute": 2,
+      "id": 8,
+      "Num": 8,
+      "Quality": 4,
+      "Shape": 1,
+      "to": 0
+    },
+    {
+      "name": "敏捷+1",
+      "Attribute": 3,
+      "id": 9,
+      "Num": 1,
+      "Quality": 1,
+      "Shape": 1,
+      "to": 10
+    },
+    {
+      "name": "敏捷+2",
+      "Attribute": 3,
+      "id": 10,
+      "Num": 2,
+      "Quality": 2,
+      "Shape": 1,
+      "to": 11
+    },
+    {
+      "name": "敏捷+4",
+      "Attribute": 3,
+      "id": 11,
+      "Num": 4,
+      "Quality": 3,
+      "Shape": 1,
+      "to": 12
+    },
+    {
+      "name": "敏捷+8",
+      "Attribute": 3,
+      "id": 12,
+      "Num": 8,
+      "Quality": 4,
+      "Shape": 1,
+      "to": 0
+    },
+    {
+      "name": "魔法+1",
+      "Attribute": 4,
+      "id": 13,
+      "Num": 1,
+      "Quality": 1,
+      "Shape": 1,
+      "to": 14
+    },
+    {
+      "name": "魔法+2",
+      "Attribute": 4,
+      "id": 14,
+      "Num": 2,
+      "Quality": 2,
+      "Shape": 1,
+      "to": 15
+    },
+    {
+      "name": "魔法+4",
+      "Attribute": 4,
+      "id": 15,
+      "Num": 4,
+      "Quality": 3,
+      "Shape": 1,
+      "to": 16
+    },
+    {
+      "name": "魔法+8",
+      "Attribute": 4,
+      "id": 16,
+      "Num": 8,
+      "Quality": 4,
+      "Shape": 1,
+      "to": 0
+    },
+    {
+      "name": "生命+6",
+      "Attribute": 1,
+      "id": 17,
+      "Num": 6,
+      "Quality": 1,
+      "Shape": 2,
+      "to": 18
+    },
+    {
+      "name": "生命+12",
+      "Attribute": 1,
+      "id": 18,
+      "Num": 12,
+      "Quality": 2,
+      "Shape": 2,
+      "to": 19
+    },
+    {
+      "name": "生命+24",
+      "Attribute": 1,
+      "id": 19,
+      "Num": 24,
+      "Quality": 3,
+      "Shape": 2,
+      "to": 20
+    },
+    {
+      "name": "生命+48",
+      "Attribute": 1,
+      "id": 20,
+      "Num": 48,
+      "Quality": 4,
+      "Shape": 2,
+      "to": 0
+    },
+    {
+      "name": "力量+2",
+      "Attribute": 2,
+      "id": 21,
+      "Num": 2,
+      "Quality": 1,
+      "Shape": 2,
+      "to": 22
+    },
+    {
+      "name": "力量+4",
+      "Attribute": 2,
+      "id": 22,
+      "Num": 4,
+      "Quality": 2,
+      "Shape": 2,
+      "to": 23
+    },
+    {
+      "name": "力量+8",
+      "Attribute": 2,
+      "id": 23,
+      "Num": 8,
+      "Quality": 3,
+      "Shape": 2,
+      "to": 24
+    },
+    {
+      "name": "力量+16",
+      "Attribute": 2,
+      "id": 24,
+      "Num": 16,
+      "Quality": 4,
+      "Shape": 2,
+      "to": 0
+    },
+    {
+      "name": "敏捷+2",
+      "Attribute": 3,
+      "id": 25,
+      "Num": 2,
+      "Quality": 1,
+      "Shape": 2,
+      "to": 26
+    },
+    {
+      "name": "敏捷+4",
+      "Attribute": 3,
+      "id": 26,
+      "Num": 4,
+      "Quality": 2,
+      "Shape": 2,
+      "to": 27
+    },
+    {
+      "name": "敏捷+8",
+      "Attribute": 3,
+      "id": 27,
+      "Num": 8,
+      "Quality": 3,
+      "Shape": 2,
+      "to": 28
+    },
+    {
+      "name": "敏捷+16",
+      "Attribute": 3,
+      "id": 28,
+      "Num": 16,
+      "Quality": 4,
+      "Shape": 2,
+      "to": 0
+    },
+    {
+      "name": "魔法+2",
+      "Attribute": 4,
+      "id": 29,
+      "Num": 2,
+      "Quality": 1,
+      "Shape": 2,
+      "to": 30
+    },
+    {
+      "name": "魔法+4",
+      "Attribute": 4,
+      "id": 30,
+      "Num": 4,
+      "Quality": 2,
+      "Shape": 2,
+      "to": 31
+    },
+    {
+      "name": "魔法+8",
+      "Attribute": 4,
+      "id": 31,
+      "Num": 8,
+      "Quality": 3,
+      "Shape": 2,
+      "to": 32
+    },
+    {
+      "name": "魔法+16",
+      "Attribute": 4,
+      "id": 32,
+      "Num": 16,
+      "Quality": 4,
+      "Shape": 2,
+      "to": 0
+    },
+    {
+      "name": "力量+3",
+      "Attribute": 2,
+      "id": 33,
+      "Num": 3,
+      "Quality": 1,
+      "Shape": 3,
+      "to": 34
+    },
+    {
+      "name": "力量+6",
+      "Attribute": 2,
+      "id": 34,
+      "Num": 6,
+      "Quality": 2,
+      "Shape": 3,
+      "to": 35
+    },
+    {
+      "name": "力量+12",
+      "Attribute": 2,
+      "id": 35,
+      "Num": 12,
+      "Quality": 3,
+      "Shape": 3,
+      "to": 36
+    },
+    {
+      "name": "力量+24",
+      "Attribute": 2,
+      "id": 36,
+      "Num": 24,
+      "Quality": 4,
+      "Shape": 3,
+      "to": 0
+    },
+    {
+      "name": "敏捷+3",
+      "Attribute": 3,
+      "id": 37,
+      "Num": 3,
+      "Quality": 1,
+      "Shape": 3,
+      "to": 38
+    },
+    {
+      "name": "敏捷+6",
+      "Attribute": 3,
+      "id": 38,
+      "Num": 6,
+      "Quality": 2,
+      "Shape": 3,
+      "to": 39
+    },
+    {
+      "name": "敏捷+12",
+      "Attribute": 3,
+      "id": 39,
+      "Num": 12,
+      "Quality": 3,
+      "Shape": 3,
+      "to": 40
+    },
+    {
+      "name": "敏捷+24",
+      "Attribute": 3,
+      "id": 40,
+      "Num": 24,
+      "Quality": 4,
+      "Shape": 3,
+      "to": 0
+    },
+    {
+      "name": "魔法+3",
+      "Attribute": 4,
+      "id": 41,
+      "Num": 3,
+      "Quality": 1,
+      "Shape": 3,
+      "to": 42
+    },
+    {
+      "name": "魔法+6",
+      "Attribute": 4,
+      "id": 42,
+      "Num": 6,
+      "Quality": 2,
+      "Shape": 3,
+      "to": 43
+    },
+    {
+      "name": "魔法+12",
+      "Attribute": 4,
+      "id": 43,
+      "Num": 12,
+      "Quality": 3,
+      "Shape": 3,
+      "to": 44
+    },
+    {
+      "name": "魔法+24",
+      "Attribute": 4,
+      "id": 44,
+      "Num": 24,
+      "Quality": 4,
+      "Shape": 3,
+      "to": 0
+    }
+  ]
+}

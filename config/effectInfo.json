@@ -23984,6 +23984,15 @@
         "argsNum": 3,
         "id": 2655,
         "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合内自身抵挡受到的[color=#52a5f2]致命一击[/color]",
+        "info": "{0}回合内自身抵挡受到的致命一击",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2656,
+        "type": 0
       }
     ],
     "ParamType": [

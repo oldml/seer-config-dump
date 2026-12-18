@@ -1,0 +1,88 @@
+{
+  "data": [
+    {
+      "combine": "100/1/1/1",
+      "id": 1,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "40/1/2;30/1/3;30/1/4",
+      "id": 2,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "35/1/2/3;35/1/2/4;20/1/3/4;10/1/1/2",
+      "id": 3,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "100/5",
+      "id": 4,
+      "losenum": 1,
+      "winnum": 5
+    },
+    {
+      "combine": "35/1/2/3;35/1/2/4;20/1/3/4;10/1/1/2",
+      "id": 5,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "100/2/2",
+      "id": 6,
+      "losenum": 1,
+      "winnum": 5
+    },
+    {
+      "combine": "35/1/2/3;35/1/2/4;20/1/3/4;10/1/1/2",
+      "id": 7,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "40/1/2;30/1/3;30/1/4",
+      "id": 8,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "100/5",
+      "id": 9,
+      "losenum": 1,
+      "winnum": 5
+    },
+    {
+      "combine": "40/1/2;30/1/3;30/1/4",
+      "id": 10,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "35/1/2/3;35/1/2/4;20/1/3/4;10/1/1/2",
+      "id": 11,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "100/2/2",
+      "id": 12,
+      "losenum": 1,
+      "winnum": 5
+    },
+    {
+      "combine": "100/1/3/4",
+      "id": 13,
+      "losenum": 0,
+      "winnum": 0
+    },
+    {
+      "combine": "100/6;100/7;100/8",
+      "id": 14,
+      "losenum": 1,
+      "winnum": 5
+    }
+  ]
+}

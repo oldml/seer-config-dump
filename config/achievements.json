@@ -19137,6 +19137,20 @@
                     "ID": 17,
                     "proicon": 1531,
                     "SpeNameBonus": 611
+                  },
+                  {
+                    "abtext": "",
+                    "achName": "碧海先驱",
+                    "Desc": "购买2027年费先遣礼包至尊档位并且成为2027年费后获得",
+                    "Threshold": "18",
+                    "title": "碧海先驱",
+                    "titleColor": "0xFFFFFF",
+                    "AbilityTitle": 0,
+                    "AchievementPoint": 10,
+                    "hide": 0,
+                    "ID": 18,
+                    "proicon": 1539,
+                    "SpeNameBonus": 615
                   }
                 ],
                 "ID": 176,

@@ -1,0 +1,169 @@
+{
+  "data": [
+    {
+      "changeReward": "",
+      "desc": "固定给赛尔豆×1000、记忆作战模组×2、泰坦之灵×20",
+      "needChange": "",
+      "probability": "1;1;1",
+      "probChangeArg": "",
+      "reward": "1_1_1000;1_1400153_2;1_1400352_20",
+      "count": 3,
+      "id": 1,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "固定给泰坦之灵×10",
+      "needChange": "",
+      "probability": "1",
+      "probChangeArg": "",
+      "reward": "1_1400352_10",
+      "count": 1,
+      "id": 2,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "固定给赛尔豆×500、风尚券×5",
+      "needChange": "",
+      "probability": "1;1",
+      "probChangeArg": "",
+      "reward": "1_1_500;1_1727935_5",
+      "count": 2,
+      "id": 3,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "赛尔豆×5000、记忆作战模组×3、泰坦之灵×2000 随机出一个，概率 50%/30%/20%",
+      "needChange": "",
+      "probability": "5000;3000;2000",
+      "probChangeArg": "",
+      "reward": "1_1_5000;1_1400153_3;1_1400352_2000",
+      "count": 1,
+      "id": 4,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "赛尔豆×9000 或记忆作战模组×5 随机出一个，概率 60%/40%",
+      "needChange": "",
+      "probability": "9000;6000",
+      "probChangeArg": "",
+      "reward": "1_1_9000;1_1400153_5",
+      "count": 1,
+      "id": 6,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "赛尔豆×2000、记忆作战模组×2、激励模组×5 随机出一个，概率 60%/25%/15%",
+      "needChange": "",
+      "probability": "6000;2500;1500",
+      "probChangeArg": "",
+      "reward": "1_1_2000;1_1400153_2;1_1400152_5",
+      "count": 1,
+      "id": 8,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "从赛尔豆×100、记忆作战模组×1、泰坦之灵×10 里任选一个",
+      "needChange": "",
+      "probability": "1;1;1",
+      "probChangeArg": "",
+      "reward": "1_1_100;1_1400153_1;1_1400352_10",
+      "count": 1,
+      "id": 9,
+      "type": 2
+    },
+    {
+      "changeReward": "",
+      "desc": "从赛尔豆×100、记忆作战模组×1、泰坦之灵×10、风尚券×5 里任选两个，不能重复",
+      "needChange": "",
+      "probability": "1;1;1;1",
+      "probChangeArg": "",
+      "reward": "1_1_100;1_1400153_1;1_1400352_10;1_1727935_5",
+      "count": 2,
+      "id": 10,
+      "type": 2
+    },
+    {
+      "changeReward": "",
+      "desc": "赛尔豆×1 或激励模组×1 随机出一个，初始 90%/10%。激励模组从第 1 次起每开一次涨 200 权重，最多涨到第 10 次，提前抽中就重置",
+      "needChange": "",
+      "probability": "9000;1000",
+      "probChangeArg": "2/1/122851/200/1/10",
+      "reward": "1_1_1;1_1400152_1",
+      "count": 1,
+      "id": 11,
+      "type": 3
+    },
+    {
+      "changeReward": "",
+      "desc": "赛尔豆×1 或限时·星际密令×1 随机出一个，90%/10%。最多 20 次必出限时·星际密令×1，中途出了就重新计数",
+      "needChange": "",
+      "probability": "9000;1000",
+      "probChangeArg": "2/2/122852/0/0/20",
+      "reward": "1_1_1;1_2500003_1",
+      "count": 1,
+      "id": 12,
+      "type": 3
+    },
+    {
+      "changeReward": "",
+      "desc": "从星际信使·米铃娜、夜宴余杯·潘多拉、茉蕊儿、谐声先知·康迪亚克、究梦旅人·天循五个未拥有皮肤里随机出一个（20%/15%/10%/30%/20%），或者给泰坦之灵×100（5%）。已经有的皮肤不参与",
+      "needChange": "",
+      "probability": "2000;1500;1000;3000;2000;500",
+      "probChangeArg": "",
+      "reward": "6_892_1;6_893_1;6_894_1;6_895_1;6_896_1;1_1400352_100",
+      "count": 1,
+      "id": 13,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "夜宴余杯·潘多拉皮肤（80%）或风尚券×30（20%）随机出一个。已有潘多拉时只出风尚券×30",
+      "needChange": "",
+      "probability": "8000;2000",
+      "probChangeArg": "",
+      "reward": "6_893_1;1_1727935_30",
+      "count": 1,
+      "id": 15,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "固定给茉蕊儿皮肤和赛尔豆×100。已有茉蕊儿时只给赛尔豆×100",
+      "needChange": "",
+      "probability": "1;1",
+      "probChangeArg": "",
+      "reward": "6_894_1;1_1_100",
+      "count": 2,
+      "id": 16,
+      "type": 1
+    },
+    {
+      "changeReward": "",
+      "desc": "从特性重组剂Ω×1、皮肤礼卡碎片×1、天赋提升药剂Ω×1 里任选一个",
+      "needChange": "",
+      "probability": "1;1;1",
+      "probChangeArg": "",
+      "reward": "1_300065_1;1_1723117_1;1_300878_1",
+      "count": 1,
+      "id": 17,
+      "type": 2
+    },
+    {
+      "changeReward": "",
+      "desc": "从泰坦之灵×10000、记忆作战模组×2、轮回神石×1、护佑神石×1、宽恕神石×1、红宝石×5、绿宝石×5、原核碎片×1000、通用刻印激活水晶×1、特性升星药剂×1 里任选三个，不能重复",
+      "needChange": "",
+      "probability": "1;1;1;1;1;1;1;1;1;1",
+      "probChangeArg": "",
+      "reward": "1_1400352_10000;1_1400153_2;1_1706926_1;1_1706924_1;1_1706925_1;1_1706927_5;1_1706928_5;1_1723855_1000;1_300066_1;1_300772_1",
+      "count": 3,
+      "id": 18,
+      "type": 2
+    }
+  ]
+}

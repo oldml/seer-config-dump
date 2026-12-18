@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "blockrandom": "2/18;1/22;1/26;1/30;1/34;1/38;1/42",
+      "monsterid": "2958",
+      "bossid": 19346,
+      "coin": 6,
+      "floorpet": 401,
+      "id": 1
+    },
+    {
+      "blockrandom": "2/18;1/22;1/26;5/30;1/34;1/38;5/42",
+      "monsterid": "2947",
+      "bossid": 19347,
+      "coin": 6,
+      "floorpet": 402,
+      "id": 2
+    },
+    {
+      "blockrandom": "2/18;5/22;1/26;1/30;5/34;1/38;1/42",
+      "monsterid": "2966",
+      "bossid": 19348,
+      "coin": 6,
+      "floorpet": 403,
+      "id": 3
+    },
+    {
+      "blockrandom": "2/19;1/23;1/27;1/31;1/35;1/39;1/43",
+      "monsterid": "4976",
+      "bossid": 19349,
+      "coin": 9,
+      "floorpet": 901,
+      "id": 4
+    },
+    {
+      "blockrandom": "2/19;1/23;1/27;5/31;1/35;1/39;5/43",
+      "monsterid": "4977",
+      "bossid": 19350,
+      "coin": 9,
+      "floorpet": 902,
+      "id": 5
+    },
+    {
+      "blockrandom": "2/19;5/23;1/27;1/31;5/35;1/39;1/43",
+      "monsterid": "4978",
+      "bossid": 19351,
+      "coin": 9,
+      "floorpet": 903,
+      "id": 6
+    }
+  ]
+}

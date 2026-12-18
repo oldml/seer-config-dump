@@ -1,0 +1,308 @@
+{
+  "data": [
+    {
+      "name": "生命+4",
+      "id": 1,
+      "itemid": 0,
+      "parameter": 1,
+      "price": 3,
+      "type": 1
+    },
+    {
+      "name": "生命+8",
+      "id": 2,
+      "itemid": 0,
+      "parameter": 2,
+      "price": 5,
+      "type": 1
+    },
+    {
+      "name": "生命+16",
+      "id": 3,
+      "itemid": 0,
+      "parameter": 3,
+      "price": 9,
+      "type": 1
+    },
+    {
+      "name": "力量+1",
+      "id": 5,
+      "itemid": 0,
+      "parameter": 5,
+      "price": 3,
+      "type": 1
+    },
+    {
+      "name": "力量+2",
+      "id": 6,
+      "itemid": 0,
+      "parameter": 6,
+      "price": 5,
+      "type": 1
+    },
+    {
+      "name": "力量+4",
+      "id": 7,
+      "itemid": 0,
+      "parameter": 7,
+      "price": 9,
+      "type": 1
+    },
+    {
+      "name": "敏捷+1",
+      "id": 9,
+      "itemid": 0,
+      "parameter": 9,
+      "price": 3,
+      "type": 1
+    },
+    {
+      "name": "敏捷+2",
+      "id": 10,
+      "itemid": 0,
+      "parameter": 10,
+      "price": 5,
+      "type": 1
+    },
+    {
+      "name": "敏捷+4",
+      "id": 11,
+      "itemid": 0,
+      "parameter": 11,
+      "price": 9,
+      "type": 1
+    },
+    {
+      "name": "魔法+1",
+      "id": 13,
+      "itemid": 0,
+      "parameter": 13,
+      "price": 3,
+      "type": 1
+    },
+    {
+      "name": "魔法+2",
+      "id": 14,
+      "itemid": 0,
+      "parameter": 14,
+      "price": 5,
+      "type": 1
+    },
+    {
+      "name": "魔法+4",
+      "id": 15,
+      "itemid": 0,
+      "parameter": 15,
+      "price": 9,
+      "type": 1
+    },
+    {
+      "name": "生命+6",
+      "id": 17,
+      "itemid": 0,
+      "parameter": 17,
+      "price": 5,
+      "type": 1
+    },
+    {
+      "name": "生命+12",
+      "id": 18,
+      "itemid": 0,
+      "parameter": 18,
+      "price": 8,
+      "type": 1
+    },
+    {
+      "name": "生命+24",
+      "id": 19,
+      "itemid": 0,
+      "parameter": 19,
+      "price": 14,
+      "type": 1
+    },
+    {
+      "name": "力量+2",
+      "id": 21,
+      "itemid": 0,
+      "parameter": 21,
+      "price": 5,
+      "type": 1
+    },
+    {
+      "name": "力量+4",
+      "id": 22,
+      "itemid": 0,
+      "parameter": 22,
+      "price": 8,
+      "type": 1
+    },
+    {
+      "name": "力量+8",
+      "id": 23,
+      "itemid": 0,
+      "parameter": 23,
+      "price": 14,
+      "type": 1
+    },
+    {
+      "name": "敏捷+2",
+      "id": 25,
+      "itemid": 0,
+      "parameter": 25,
+      "price": 5,
+      "type": 1
+    },
+    {
+      "name": "敏捷+4",
+      "id": 26,
+      "itemid": 0,
+      "parameter": 26,
+      "price": 8,
+      "type": 1
+    },
+    {
+      "name": "敏捷+8",
+      "id": 27,
+      "itemid": 0,
+      "parameter": 27,
+      "price": 14,
+      "type": 1
+    },
+    {
+      "name": "魔法+2",
+      "id": 29,
+      "itemid": 0,
+      "parameter": 29,
+      "price": 5,
+      "type": 1
+    },
+    {
+      "name": "魔法+4",
+      "id": 30,
+      "itemid": 0,
+      "parameter": 30,
+      "price": 8,
+      "type": 1
+    },
+    {
+      "name": "魔法+8",
+      "id": 31,
+      "itemid": 0,
+      "parameter": 31,
+      "price": 14,
+      "type": 1
+    },
+    {
+      "name": "力量+3",
+      "id": 33,
+      "itemid": 0,
+      "parameter": 33,
+      "price": 6,
+      "type": 1
+    },
+    {
+      "name": "力量+6",
+      "id": 34,
+      "itemid": 0,
+      "parameter": 34,
+      "price": 10,
+      "type": 1
+    },
+    {
+      "name": "力量+12",
+      "id": 35,
+      "itemid": 0,
+      "parameter": 35,
+      "price": 17,
+      "type": 1
+    },
+    {
+      "name": "敏捷+3",
+      "id": 37,
+      "itemid": 0,
+      "parameter": 37,
+      "price": 6,
+      "type": 1
+    },
+    {
+      "name": "敏捷+6",
+      "id": 38,
+      "itemid": 0,
+      "parameter": 38,
+      "price": 10,
+      "type": 1
+    },
+    {
+      "name": "敏捷+12",
+      "id": 39,
+      "itemid": 0,
+      "parameter": 39,
+      "price": 17,
+      "type": 1
+    },
+    {
+      "name": "魔法+3",
+      "id": 41,
+      "itemid": 0,
+      "parameter": 41,
+      "price": 6,
+      "type": 1
+    },
+    {
+      "name": "魔法+6",
+      "id": 42,
+      "itemid": 0,
+      "parameter": 42,
+      "price": 10,
+      "type": 1
+    },
+    {
+      "name": "魔法+12",
+      "id": 43,
+      "itemid": 0,
+      "parameter": 43,
+      "price": 17,
+      "type": 1
+    },
+    {
+      "name": "生命之瓶",
+      "id": 44,
+      "itemid": 1728710,
+      "parameter": 7,
+      "price": 3,
+      "type": 2
+    },
+    {
+      "name": "生命之盏",
+      "id": 45,
+      "itemid": 1728711,
+      "parameter": 12,
+      "price": 5,
+      "type": 2
+    },
+    {
+      "name": "先见细枝",
+      "id": 46,
+      "itemid": 1728712,
+      "parameter": 1,
+      "price": 6,
+      "type": 3
+    },
+    {
+      "name": "先见粗支",
+      "id": 47,
+      "itemid": 1728713,
+      "parameter": 2,
+      "price": 11,
+      "type": 3
+    },
+    {
+      "name": "无限光",
+      "id": 48,
+      "itemid": 1728714,
+      "parameter": 3,
+      "price": 5,
+      "type": 3
+    }
+  ]
+}

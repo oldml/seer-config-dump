@@ -14073,7 +14073,7 @@
           }
         ],
         "ID": 783,
-        "Jumptarget": 0,
+        "Jumptarget": 114026,
         "MonID": 3954,
         "Type": 8
       },
@@ -14091,7 +14091,7 @@
           }
         ],
         "ID": 784,
-        "Jumptarget": 0,
+        "Jumptarget": 114026,
         "MonID": 3739,
         "Type": 8
       },
@@ -16146,6 +16146,24 @@
         "Jumptarget": 114194,
         "MonID": 4853,
         "Type": 3
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "Name": "圣光灵皇",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "ID": 899,
+        "Jumptarget": 2,
+        "MonID": 3311,
+        "Type": 0
       }
     ]
   }

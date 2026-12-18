@@ -5637,6 +5637,13 @@
       "isFullScreen": 0
     },
     {
+      "moduleName": "seberst",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 926,
+      "isFullScreen": 1
+    },
+    {
       "moduleName": "zuma",
       "resConfig": null,
       "currAppDo": 1,
@@ -7160,6 +7167,69 @@
       "resConfig": null,
       "currAppDo": 1,
       "id": 1349,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getskjsmain",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1350,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "cardNumberGameEntry",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1351,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "saierjumpActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1352,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "elfTrialGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1353,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "preliminaryGiftOf2027MainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1354,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "gethdjsmain",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1355,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "yearvip2027Alert",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1356,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "yearvip2027",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1357,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "yearvip2027PV",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1358,
       "isFullScreen": 1
     }
   ]

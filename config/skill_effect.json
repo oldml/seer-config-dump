@@ -36344,6 +36344,21 @@
       "tagAboss": 1,
       "tagBboss": 1,
       "tagCboss": 1
+    },
+    {
+      "formattingAdjustment": "",
+      "ifTextItalic": "",
+      "info": "{0}回合内自身抵挡受到的致命一击",
+      "tagA": "免伤",
+      "tagB": "",
+      "tagC": "",
+      "argsNum": 1,
+      "Bosseffective": 1,
+      "id": 2656,
+      "isif": 0,
+      "tagAboss": 1,
+      "tagBboss": 1,
+      "tagCboss": 1
     }
   ]
 }
