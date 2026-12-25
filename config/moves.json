@@ -803400,7 +803400,7 @@
           "Type": 46
         },
         {
-          "info": "恢复自身一定体力",
+          "info": "",
           "Name": "浓尘翻涌",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
@@ -803424,7 +803424,7 @@
           "Type": 221
         },
         {
-          "info": " ",
+          "info": "",
           "Name": "测试技能0",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
@@ -803451,7 +803451,7 @@
           "Type": 221
         },
         {
-          "info": " ",
+          "info": "",
           "Name": "测试技能1",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
@@ -803480,7 +803480,7 @@
           "Type": 221
         },
         {
-          "info": " ",
+          "info": "",
           "Name": "测试技能2",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
@@ -803507,7 +803507,7 @@
           "Type": 221
         },
         {
-          "info": " ",
+          "info": "",
           "Name": "测试技能3",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
@@ -803537,7 +803537,7 @@
           "Type": 13
         },
         {
-          "info": " ",
+          "info": "",
           "Name": "测试技能4",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
@@ -803588,7 +803588,7 @@
           "Type": 12
         },
         {
-          "info": " ",
+          "info": "",
           "Name": "测试技能6",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
