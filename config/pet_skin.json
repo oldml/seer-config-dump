@@ -14883,7 +14883,7 @@
           }
         ],
         "ID": 828,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 3586,
         "Type": 3
       },
@@ -14901,7 +14901,7 @@
           }
         ],
         "ID": 829,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4358,
         "Type": 3
       },
@@ -14919,7 +14919,7 @@
           }
         ],
         "ID": 830,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 3886,
         "Type": 3
       },
@@ -14937,7 +14937,7 @@
           }
         ],
         "ID": 831,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4629,
         "Type": 3
       },
@@ -15099,7 +15099,7 @@
           }
         ],
         "ID": 840,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4911,
         "Type": 3
       },
@@ -15153,7 +15153,7 @@
           }
         ],
         "ID": 843,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 3940,
         "Type": 3
       },
@@ -15243,7 +15243,7 @@
           }
         ],
         "ID": 848,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4915,
         "Type": 3
       },
@@ -15261,7 +15261,7 @@
           }
         ],
         "ID": 849,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4908,
         "Type": 3
       },
@@ -16164,6 +16164,24 @@
         "Jumptarget": 2,
         "MonID": 3311,
         "Type": 0
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "Name": "织夜寻鹿·索杰德尔",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 11,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "ID": 900,
+        "Jumptarget": 114196,
+        "MonID": 4599,
+        "Type": 8
       }
     ]
   }

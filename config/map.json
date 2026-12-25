@@ -17434,6 +17434,27 @@
       "id": 2183,
       "MapRatio": 1,
       "pic": 2183
+    },
+    {
+      "DeviceID": "",
+      "Ename": "Destination Reached",
+      "name": "场景占位",
+      "notes": "真实场景",
+      "sound": "rakai_03_bgm",
+      "NPCID": null,
+      "NPCXYZ": null,
+      "PlayerXYZ": [
+        530,
+        400
+      ],
+      "WildBossID": null,
+      "WildBossPoint": null,
+      "WildBossWeight": null,
+      "enterMap": 0,
+      "GroupID": 0,
+      "id": 2184,
+      "MapRatio": 1,
+      "pic": 2184
     }
   ]
 }

@@ -552856,6 +552856,149 @@
           "Type": 8
         },
         {
+          "info": "开始免疫并反弹异常状态了；令对手睡眠了；受到伤害过大则恢复自身全部体力；开始附加弱化类异常状态",
+          "Name": "遗声留怀",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            191,
+            2533,
+            775,
+            2102
+          ],
+          "SideEffectArg": [
+            4,
+            100,
+            8,
+            2,
+            3,
+            300,
+            3,
+            100,
+            1
+          ],
+          "Accuracy": 95,
+          "AtkNum": 0,
+          "AtkType": 3,
+          "Category": 4,
+          "CritRate": 0,
+          "ID": 29548,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 1,
+          "ordinary": 0,
+          "Power": 0,
+          "Priority": 0,
+          "Soercemove": 0,
+          "Type": 8
+        },
+        {
+          "info": "全属性都提升了，自身不处于能力提升状态时提升效果翻倍；开始慢慢恢复自身体力了，自身体力低于1/2时恢复效果翻倍；自身攻击将无视对手攻击免疫效果；出手变得更快了",
+          "Name": "忆梦垂丝",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            962,
+            707,
+            1926,
+            843
+          ],
+          "SideEffectArg": [
+            1,
+            4,
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "Accuracy": 95,
+          "AtkNum": 0,
+          "AtkType": 3,
+          "Category": 4,
+          "CritRate": 0,
+          "ID": 29549,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 1,
+          "ordinary": 0,
+          "Power": 0,
+          "Priority": 0,
+          "Soercemove": 0,
+          "Type": 8
+        },
+        {
+          "info": "抵抗异常状态的能力提升了；对手使用属性技能则有概率被冰封；开始恢复体力并造成等量固伤了",
+          "Name": "神谕之雪",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            48,
+            152,
+            1290
+          ],
+          "SideEffectArg": [
+            3,
+            3,
+            50,
+            15,
+            3,
+            3
+          ],
+          "Accuracy": 95,
+          "AtkNum": 0,
+          "AtkType": 3,
+          "Category": 4,
+          "CritRate": 0,
+          "ID": 29550,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 1,
+          "ordinary": 0,
+          "Power": 0,
+          "Priority": 0,
+          "Soercemove": 0,
+          "Type": 8
+        },
+        {
+          "info": "攻击提升了很多；速度提升了；有概率使对手的属性技能失效；出手变得更快了",
+          "Name": "雪花圆舞",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            4,
+            4,
+            695,
+            843
+          ],
+          "SideEffectArg": [
+            0,
+            100,
+            2,
+            4,
+            100,
+            1,
+            3,
+            30,
+            2,
+            1
+          ],
+          "Accuracy": 95,
+          "AtkNum": 0,
+          "AtkType": 3,
+          "Category": 4,
+          "CritRate": 0,
+          "ID": 29551,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 1,
+          "ordinary": 0,
+          "Power": 0,
+          "Priority": 0,
+          "Soercemove": 0,
+          "Type": 8
+        },
+        {
           "info": "",
           "Name": "千星死魂灭",
           "FriendSideEffect": null,
@@ -803064,16 +803207,207 @@
           "Type": 82
         },
         {
+          "info": "",
+          "Name": "过隙",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            948,
+            712,
+            719,
+            1128
+          ],
+          "SideEffectArg": [
+            40,
+            2,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            100,
+            28,
+            1
+          ],
+          "Accuracy": 97,
+          "AtkNum": 0,
+          "AtkType": 0,
+          "Category": 2,
+          "CritRate": 1,
+          "ID": 38689,
+          "MaxPP": 20,
+          "MonID": 0,
+          "MustHit": 0,
+          "ordinary": 0,
+          "Power": 85,
+          "Priority": 3,
+          "Soercemove": 0,
+          "Type": 71
+        },
+        {
+          "info": "",
+          "Name": "孤途泡影",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            881,
+            1192,
+            1881,
+            920
+          ],
+          "SideEffectArg": [
+            50
+          ],
+          "Accuracy": 97,
+          "AtkNum": 0,
+          "AtkType": 0,
+          "Category": 2,
+          "CritRate": 1,
+          "ID": 38690,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 1,
+          "ordinary": 0,
+          "Power": 150,
+          "Priority": 0,
+          "Soercemove": 0,
+          "Type": 71
+        },
+        {
+          "info": "",
+          "Name": "拉卡伊希冀",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            2299,
+            663,
+            469,
+            1718
+          ],
+          "SideEffectArg": [
+            3,
+            100,
+            10,
+            3,
+            100,
+            30,
+            50,
+            50
+          ],
+          "Accuracy": 95,
+          "AtkNum": 0,
+          "AtkType": 0,
+          "Category": 2,
+          "CritRate": 1,
+          "ID": 38691,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 1,
+          "ordinary": 0,
+          "Power": 160,
+          "Priority": 0,
+          "Soercemove": 0,
+          "Type": 71
+        },
+        {
+          "info": "",
+          "Name": "秘制拐杖",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            948,
+            553
+          ],
+          "SideEffectArg": [
+            5,
+            50,
+            15
+          ],
+          "Accuracy": 97,
+          "AtkNum": 0,
+          "AtkType": 0,
+          "Category": 1,
+          "CritRate": 1,
+          "ID": 38692,
+          "MaxPP": 20,
+          "MonID": 0,
+          "MustHit": 0,
+          "ordinary": 0,
+          "Power": 85,
+          "Priority": 2,
+          "Soercemove": 0,
+          "Type": 46
+        },
+        {
+          "info": "",
+          "Name": "静夜思甜",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            77,
+            677
+          ],
+          "SideEffectArg": [
+            3,
+            300,
+            3
+          ],
+          "Accuracy": 97,
+          "AtkNum": 0,
+          "AtkType": 0,
+          "Category": 1,
+          "CritRate": 1,
+          "ID": 38693,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 0,
+          "ordinary": 0,
+          "Power": 150,
+          "Priority": 0,
+          "Soercemove": 0,
+          "Type": 46
+        },
+        {
+          "info": "",
+          "Name": "圣临之日",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            959,
+            997,
+            582
+          ],
+          "SideEffectArg": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "Accuracy": 95,
+          "AtkNum": 0,
+          "AtkType": 0,
+          "Category": 1,
+          "CritRate": 1,
+          "ID": 38694,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 1,
+          "ordinary": 0,
+          "Power": 160,
+          "Priority": 0,
+          "Soercemove": 0,
+          "Type": 46
+        },
+        {
           "info": "恢复自身一定体力",
           "Name": "浓尘翻涌",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            43
+            2640
           ],
-          "SideEffectArg": [
-            2
-          ],
+          "SideEffectArg": null,
           "Accuracy": 100,
           "AtkNum": 0,
           "AtkType": 3,
@@ -803091,15 +803425,44 @@
         },
         {
           "info": " ",
+          "Name": "测试技能0",
+          "FriendSideEffect": null,
+          "FriendSideEffectArg": null,
+          "SideEffect": [
+            2641
+          ],
+          "SideEffectArg": [
+            15,
+            1
+          ],
+          "Accuracy": 100,
+          "AtkNum": 0,
+          "AtkType": 3,
+          "Category": 1,
+          "CritRate": 1,
+          "ID": 40002,
+          "MaxPP": 5,
+          "MonID": 0,
+          "MustHit": 0,
+          "ordinary": 0,
+          "Power": 85,
+          "Priority": 3,
+          "Soercemove": 0,
+          "Type": 221
+        },
+        {
+          "info": " ",
           "Name": "测试技能1",
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2528
+            2642
           ],
           "SideEffectArg": [
-            1,
-            100
+            4,
+            100,
+            27,
+            1
           ],
           "Accuracy": 100,
           "AtkNum": 0,
@@ -803122,7 +803485,7 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2529
+            2643
           ],
           "SideEffectArg": [
             3,
@@ -803149,11 +803512,14 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2530
+            2644
           ],
           "SideEffectArg": [
-            100,
-            0
+            4,
+            3,
+            2,
+            2,
+            100
           ],
           "Accuracy": 100,
           "AtkNum": 0,
@@ -803176,11 +803542,10 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2532
+            2645
           ],
           "SideEffectArg": [
-            1,
-            1,
+            100,
             50
           ],
           "Accuracy": 95,
@@ -803204,13 +803569,9 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2533
+            2646
           ],
-          "SideEffectArg": [
-            100,
-            0,
-            2
-          ],
+          "SideEffectArg": null,
           "Accuracy": 95,
           "AtkNum": 0,
           "AtkType": 0,
@@ -803232,12 +803593,12 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2471
+            2647
           ],
           "SideEffectArg": [
             100,
-            41,
-            41
+            2,
+            22
           ],
           "Accuracy": 95,
           "AtkNum": 0,
@@ -803260,10 +803621,11 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2201
+            2648
           ],
           "SideEffectArg": [
-            60
+            50,
+            1
           ],
           "Accuracy": 97,
           "AtkNum": 0,
@@ -803286,11 +803648,9 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2202
+            2649
           ],
-          "SideEffectArg": [
-            4
-          ],
+          "SideEffectArg": null,
           "Accuracy": 95,
           "AtkNum": 0,
           "AtkType": 0,
@@ -803312,7 +803672,7 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2203
+            2650
           ],
           "SideEffectArg": null,
           "Accuracy": 95,
@@ -803336,9 +803696,12 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2152
+            2651
           ],
-          "SideEffectArg": null,
+          "SideEffectArg": [
+            1,
+            30
+          ],
           "Accuracy": 100,
           "AtkNum": 0,
           "AtkType": 0,
@@ -803349,7 +803712,7 @@
           "MonID": 0,
           "MustHit": 0,
           "ordinary": 0,
-          "Power": 0,
+          "Power": 120,
           "Priority": 0,
           "Soercemove": 0,
           "Type": 31
@@ -803360,7 +803723,7 @@
           "FriendSideEffect": null,
           "FriendSideEffectArg": null,
           "SideEffect": [
-            2153
+            2652
           ],
           "SideEffectArg": null,
           "Accuracy": 95,
@@ -803373,7 +803736,7 @@
           "MonID": 0,
           "MustHit": 1,
           "ordinary": 0,
-          "Power": 0,
+          "Power": 120,
           "Priority": 0,
           "Soercemove": 0,
           "Type": 85

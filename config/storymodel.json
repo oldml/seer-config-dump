@@ -5279,6 +5279,17 @@
       "portrait": "shenliu2_fg",
       "id": 480,
       "scale": 3
+    },
+    {
+      "CharacterID": "shihai",
+      "emoji": "",
+      "emojixy": "",
+      "head": "",
+      "initialposition": "0,50",
+      "name": "始骸",
+      "portrait": "shihai_fg",
+      "id": 481,
+      "scale": 1
     }
   ]
 }

@@ -5730,14 +5730,14 @@
       "unlocktype": 1
     },
     {
-      "desc": "活动获得",
+      "desc": "参与“瑚中之剑”活动获得",
       "goto": "",
-      "name": "1225名片",
+      "name": "瑚中之剑",
       "spine": "",
       "text": "我是名片",
       "checkown": 0,
       "finishTime": 0,
-      "hide": 1,
+      "hide": 0,
       "icon": 72,
       "id": 338,
       "rarity": 4,

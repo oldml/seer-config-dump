@@ -7231,6 +7231,27 @@
       "currAppDo": 1,
       "id": 1358,
       "isFullScreen": 1
+    },
+    {
+      "moduleName": "padoruGameEntry",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1359,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "deerBellSignInMain",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1360,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "christmasSkinSellPanel2026",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1361,
+      "isFullScreen": 1
     }
   ]
 }

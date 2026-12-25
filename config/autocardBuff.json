@@ -8609,6 +8609,20 @@
       "IsManifestEffect": 0,
       "IsPlaceEffect": 0,
       "IsSelect": 0
+    },
+    {
+      "buffDes": "升级至商店等级a后，额外获得b枚金币",
+      "buffobject": "芯片效果",
+      "buffparam": "a_b",
+      "effectIcon": "",
+      "id": 60117,
+      "IsBfBattleEffect": 0,
+      "IsColdWaveEffect": 0,
+      "IsDeathEffect": 0,
+      "IsGrowthEffect": 0,
+      "IsManifestEffect": 0,
+      "IsPlaceEffect": 0,
+      "IsSelect": 0
     }
   ]
 }

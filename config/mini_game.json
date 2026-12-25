@@ -114,6 +114,14 @@
       "id": 14,
       "realId": 1,
       "type": 6
+    },
+    {
+      "path": "Assets/Game/Prefabs/swordcoral/scenes/SwordcoralBattle.unity",
+      "child": null,
+      "health": 1,
+      "id": 15,
+      "realId": 1,
+      "type": 7
     }
   ]
 }

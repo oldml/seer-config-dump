@@ -3,6 +3,38 @@
     "UnbindActivity": {
       "Unbindmintinfo": [
         {
+          "MintmarkID": 42734,
+          "NeedConsumeNum": 168
+        },
+        {
+          "MintmarkID": 42735,
+          "NeedConsumeNum": 168
+        },
+        {
+          "MintmarkID": 42736,
+          "NeedConsumeNum": 168
+        },
+        {
+          "MintmarkID": 42737,
+          "NeedConsumeNum": 168
+        },
+        {
+          "MintmarkID": 42738,
+          "NeedConsumeNum": 168
+        },
+        {
+          "MintmarkID": 42739,
+          "NeedConsumeNum": 168
+        },
+        {
+          "MintmarkID": 42740,
+          "NeedConsumeNum": 168
+        },
+        {
+          "MintmarkID": 42741,
+          "NeedConsumeNum": 168
+        },
+        {
           "MintmarkID": 42716,
           "NeedConsumeNum": 348
         },
@@ -164,6 +196,10 @@
         },
         {
           "MintmarkID": 42714,
+          "NeedConsumeNum": 348
+        },
+        {
+          "MintmarkID": 42742,
           "NeedConsumeNum": 348
         },
         {
@@ -1093,6 +1129,14 @@
         {
           "MintmarkID": 42703,
           "NeedConsumeNum": 318
+        },
+        {
+          "MintmarkID": 42729,
+          "NeedConsumeNum": 318
+        },
+        {
+          "MintmarkID": 42744,
+          "NeedConsumeNum": 288
         },
         {
           "MintmarkID": 40856,
